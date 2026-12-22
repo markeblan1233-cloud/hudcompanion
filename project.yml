@@ -1,0 +1,31 @@
+name: HudCompanion
+options:
+  bundleIdPrefix: com.leontap
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  HudCompanion:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - path: HudCompanion
+    info:
+      path: HudCompanion/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.leontap.hudcompanion
+        PRODUCT_NAME: HudCompanion
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_IDENTITY: ""
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGNING_ALLOWED: "NO"
+        ENABLE_BITCODE: "NO"
+schemes:
+  HudCompanion:
+    build:
+      targets:
+        HudCompanion: all
+    archive:
+      config: Release
